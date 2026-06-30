@@ -1,0 +1,39 @@
+{
+  "name": "kuro-diab",
+  "displayName": "Kuro Diab Theme",
+  "description": "A port of the simple opinionated dark theme with Fuchsia accent — Kuro for VS Code",
+  "version": "1.0.0",
+  "publisher": "sitischu",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "kuro",
+    "dark",
+    "theme",
+    "fuchsia",
+    "tomorrow-night"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SitiSchu/kuro"
+  },
+  "homepage": "https://github.com/SitiSchu/kuro",
+  "bugs": {
+    "url": "https://github.com/SitiSchu/kuro/issues"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kuro Diab",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kuro-color-theme.json"
+      }
+    ]
+  }
+}
