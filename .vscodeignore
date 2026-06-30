@@ -1,0 +1,7 @@
+.vscode/**
+.gitignore
+.gitattributes
+.vscodeignore
+node_modules
+src/**
+*.zip
